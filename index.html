@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn - Red profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .linkedin-blue {
+            color: #0A66C2;
+        }
+        .illustration {
+            background: linear-gradient(135deg, #F5E6D3 0%, #E8C4B0 100%);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header Navigation -->
+    <header class="border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="text-2xl font-bold">
+                <span class="linkedin-blue">Linked</span><span class="text-blue-900">in</span>
+            </div>
+            <nav class="flex gap-6 items-center">
+                <a href="#" class="text-gray-600 text-sm hover:text-gray-900">Unirse con el currículum</a>
+                <a href="#" class="text-gray-600 text-sm hover:text-gray-900">Unirse ahora</a>
+                <button class="border-2 border-blue-600 text-blue-600 px-6 py-1.5 rounded-full font-semibold text-sm hover:bg-blue-50">
+                    Iniciar sesión
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <div class="grid grid-cols-2 gap-12 items-center">
+            <!-- Left Section - Form -->
+            <div>
+                <h1 class="text-5xl font-bold linkedin-blue mb-8 leading-tight">
+                    ¡Te damos la bienvenida a tu comunidad profesional!
+                </h1>
+
+                <!-- Form -->
+                <form class="space-y-4">
+                    <div>
+                        <input 
+                            type="email" 
+                            placeholder="Email o número de teléfono" 
+                            class="w-full px-4 py-3 border border-gray-300 rounded text-sm focus:outline-none focus:border-blue-600"
+                        >
+                    </div>
+                    <div class="flex gap-2">
+                        <input 
+                            type="password" 
+                            placeholder="Contraseña" 
+                            class="flex-1 px-4 py-3 border border-gray-300 rounded text-sm focus:outline-none focus:border-blue-600"
+                        >
+                        <button type="button" class="text-blue-600 text-sm font-semibold hover:underline">
+                            Mostrar
+                        </button>
+                    </div>
+                    <div class="text-right">
+                        <a href="#" class="text-blue-600 text-sm hover:underline">
+                            ¿Has olvidado la contraseña?
+                        </a>
+                    </div>
+                    <button 
+                        type="submit" 
+                        class="w-full bg-blue-600 text-white py-3 rounded-full font-semibold text-lg hover:bg-blue-700"
+                    >
+                        Iniciar sesión
+                    </button>
+                </form>
+
+                <!-- Divider -->
+                <div class="flex items-center my-6">
+                    <div class="flex-1 border-t border-gray-300"></div>
+                    <span class="px-3 text-gray-500 text-sm">o</span>
+                    <div class="flex-1 border-t border-gray-300"></div>
+                </div>
+
+                <!-- Google Sign In -->
+                <button class="w-full border-2 border-gray-300 py-3 rounded-full font-semibold text-gray-700 hover:border-gray-400 flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24">
+                        <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" class="text-xs">G</text>
+                    </svg>
+                    Iniciar sesión con Google
+                </button>
+            </div>
+
+            <!-- Right Section - Illustration -->
+            <div class="flex justify-center">
+                <div class="illustration w-96 h-96 relative flex items-center justify-center">
+                    <!-- Simplified illustration with SVG elements -->
+                    <svg viewBox="0 0 400 400" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Desk -->
+                        <rect x="50" y="200" width="300" height="150" fill="#8B7355" rx="5"/>
+                        <rect x="80" y="190" width="240" height="15" fill="#A0826D"/>
+                        
+                        <!-- Left Person sitting -->
+                        <circle cx="120" cy="120" r="25" fill="#2C3E50"/>
+                        <rect x="100" y="150" width="40" height="50" fill="#E8956E" rx="3"/>
+                        <rect x="105" y="150" width="30" height="35" fill="#2C3E50" rx="2"/>
+                        
+                        <!-- Right Person sitting -->
+                        <circle cx="280" cy="100" r="28" fill="#8B6F47"/>
+                        <rect x="255" y="135" width="50" height="60" fill="#4A90E2" rx="3"/>
+                        <rect x="260" y="135" width="40" height="40" fill="#2C3E50" rx="2"/>
+                        
+                        <!-- Lamp -->
+                        <circle cx="200" cy="80" r="15" fill="#D97E52"/>
+                        <rect x="197" y="90" width="6" height="30" fill="#333"/>
+                        
+                        <!-- Laptop -->
+                        <rect x="150" y="210" width="80" height="50" fill="#34495E"/>
+                        <rect x="155" y="215" width="70" height="40" fill="#2C3E50"/>
+                        
+                        <!-- Cup -->
+                        <circle cx="280" cy="200" r="12" fill="#E8956E"/>
+                        <ellipse cx="280" cy="188" rx="15" ry="8" fill="#D4854A"/>
+                        
+                        <!-- Books -->
+                        <rect x="260" y="210" width="8" height="25" fill="#E74C3C"/>
+                        <rect x="270" y="212" width="8" height="23" fill="#3498DB"/>
+                        
+                        <!-- Pictures on wall -->
+                        <rect x="300" y="100" width="25" height="30" fill="#E74C3C" stroke="#333" stroke-width="2"/>
+                        <rect x="330" y="100" width="25" height="30" fill="#3498DB" stroke="#333" stroke-width="2"/>
+                        
+                        <!-- Dog under desk -->
+                        <ellipse cx="100" cy="280" rx="20" ry="15" fill="#555"/>
+                        <circle cx="110" cy="270" r="8" fill="#555"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
